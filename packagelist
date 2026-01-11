@@ -207,6 +207,7 @@ git-credential-manager-core-deb
 git-delta-deb
 git-extras-git
 gitblade-deb
+gitea-cli-bin
 gitfiend-deb
 github-cli-bin
 github-cli-deb

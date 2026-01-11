@@ -4065,6 +4065,23 @@ pkgbase = gitblade-deb
 
 pkgname = gitblade-deb
 ---
+pkgbase = gitea-cli-bin
+	pkgver = 0.11.1
+	pkgrel = 1
+	pkgdesc = Command line tool to interact with Gitea servers.
+	url = https://gitea.com/gitea/tea
+	arch = amd64
+	arch = arm64
+	provides = tea
+	license = MIT
+	maintainer = John Schmidt p4p4j0hn <john@schmidthaus.rocks>
+	source_amd64 = https://gitea.com/gitea/tea/releases/download/v0.11.1/tea-0.11.1-linux-amd64.xz
+	sha256sums_amd64 = 6dcd0667d24101cc76c7bcc329a9152d051b6ed3cceed843c53748700fc68bac
+	source_arm64 = https://gitea.com/gitea/tea/releases/download/v0.11.1/tea-0.11.1-linux-arm64.xz
+	sha256sums_arm64 = 3cfe68023f1008a060affd241445dc210146a3bddd49165641c63ad421ff04f6
+
+pkgname = gitea-cli-bin
+---
 pkgbase = gitfiend-deb
 	gives = gitfiend
 	pkgver = 0.45.3
